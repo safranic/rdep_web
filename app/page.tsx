@@ -1,4 +1,4 @@
-import { getFeed } from '@/lib/rss'
+import { getFeed, type Post } from '@/lib/rss'
 import Header from '@/components/Header'
 import Footer from '@/components/Footer'
 import PostCard from '@/components/PostCard'
@@ -6,7 +6,7 @@ import PostCard from '@/components/PostCard'
 export const revalidate = 3600
 
 export default async function HomePage() {
-  let posts = []
+  let posts: Post[] = []
   let error = false
 
   try {
